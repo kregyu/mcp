@@ -2,6 +2,10 @@
 
 基于官方 [@modelcontextprotocol/sdk](https://github.com/modelcontextprotocol/typescript-sdk) 开发的KPC组件库AI代码生成服务，彻底解决AI幻觉问题。
 
+<a href="https://glama.ai/mcp/servers/@kregyu/mcp">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@kregyu/mcp/badge" alt="KPC Component Library Server MCP server" />
+</a>
+
 ## 🎯 解决的问题
 
 1. **AI幻觉问题**: AI经常使用不存在的组件属性或错误的API
